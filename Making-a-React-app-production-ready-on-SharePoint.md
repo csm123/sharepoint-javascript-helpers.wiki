@@ -1,4 +1,4 @@
-You'll need to use the minified version of React. See the [React page on CDNJS](https://cdnjs.com/libraries/react/) and use the .min.js version in a <script> tag.
+You'll need to use the minified version of React. See the [React page on CDNJS](https://cdnjs.com/libraries/react/) and use the .min.js version in a script tag.
 
 Remove the script tag for JSXTransformer.
 
